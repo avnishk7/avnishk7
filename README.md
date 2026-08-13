@@ -1,265 +1,321 @@
-::: {align="center"}
-# 👋 Hi, I'm [Avnish]{style="color:#7C83FD;"}
+<div align="center">
 
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=00F7A5&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Excel+%7C+Power+BI;Turning+Data+into+Actionable+Insights" alt="Typing SVG" />`{=html}
+# 👋 Hi, I'm Avnish
 
-`<img src="https://komarev.com/ghpvc/?username=avnishk7&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views" />`{=html}
-`<img src="https://img.shields.io/github/followers/avnishk7?label=Followers&style=for-the-badge&color=6C63FF" alt="Followers" />`{=html}
-:::
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=7DD3FC&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Excel+%7C+Power+BI;Turning+Data+into+Actionable+Insights" alt="Typing SVG">
 
-------------------------------------------------------------------------
+<br><br>
 
-::: {align="center"}
-📍 **India**   \|   🎓 **MCA Student @ LPU (Online)**   \|   💼 **Open
-to Opportunities**   \|   📫 **Connect with me**
-:::
+<img src="https://komarev.com/ghpvc/?username=avnishk7&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views">
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/github/followers/avnishk7?label=Followers&style=for-the-badge&color=6C63FF" alt="Followers">
+
+</div>
+
+---
+
+<div align="center">
+
+📍 Faridabad, Haryana &nbsp;&nbsp; | &nbsp;&nbsp;
+🎓 MCA Student @ LPU (Online) &nbsp;&nbsp; | &nbsp;&nbsp;
+💼 Aspiring Data Analyst
+
+</div>
+
+---
 
 ## 🧑‍💻 About Me
 
-```{=html}
-<table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-I am an aspiring **Data Analyst** with a strong interest in transforming
-raw data into meaningful insights and solving real-world business
-problems.
+I am an aspiring **Data Analyst** with a strong interest in transforming raw data into meaningful insights and solving real-world business problems.
 
-I enjoy working with data, building dashboards, writing efficient SQL
-queries, and exploring datasets to support better decision-making.
+I enjoy working with data, writing SQL queries, building dashboards, analyzing datasets, and continuously improving my analytical skills.
 
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-📊 Passionate about Data Analysis & Visualization\
-🗄️ Strong in SQL & Data Management\
-🐍 Learning Python for Data Analysis\
-📈 Building dashboards using Power BI\
-📗 Comfortable with Excel for data analysis\
-🚀 Always learning and exploring new tools
+### 💡 What I Do
 
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-</table>
-```
+- 📊 Data Analysis & Visualization
+- 🗄️ SQL & Database Analysis
+- 🐍 Python for Data Analysis
+- 📈 Power BI Dashboards
+- 📗 Excel Data Analysis
+- 🔍 Data Cleaning & Exploration
+- 🚀 Building Real-World Data Projects
 
-------------------------------------------------------------------------
+---
 
 # 🛠️ Tools & Technologies
 
-::: {align="center"}
+<div align="center">
+
 ### 📊 Data Analytics
 
-`<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />`{=html}
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />`{=html}
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 
 ### 🐍 Python Libraries
 
-`<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />`{=html}
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
 
-### 💼 Business & Finance Tools
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
 
-`<img src="https://img.shields.io/badge/Tally%20ERP-0D8BD7?style=for-the-badge" />`{=html}
-`<img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" />`{=html}
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white">
 
 ### 💻 Development Tools
 
-`<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />`{=html}
-:::
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+
+</div>
+
+---
 
 # 🏆 Certifications & Achievements
 
-::: {align="center"}
-### 🥇 HackerRank SQL Certifications
+<div align="center">
 
-`<img src="https://img.shields.io/badge/SQL-Basic-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/SQL-Intermediate-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/SQL-Advanced-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white" />`{=html}
+## 🥇 HackerRank SQL Certifications
 
-`<br>`{=html}`<br>`{=html}
+<a href="https://www.hackerrank.com/certificates/7a34c255191a">
 
-### 🏅 LeetCode Achievement
+<img src="https://img.shields.io/badge/SQL-Advanced-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white">
 
-`<img src="https://img.shields.io/badge/LeetCode-50%20SQL%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />`{=html}
+</a>
 
-`<br>`{=html}`<br>`{=html}
+<br>
 
-```{=html}
-<!-- Replace the URL below with the direct URL of your HackerRank Advanced SQL certificate if you want the badge to open the certificate. -->
-```
-`<a href="https://www.hackerrank.com/certificates/7a34c255191a">`{=html}
-`<img src="https://img.shields.io/badge/View%20Advanced%20SQL%20Certificate-HackerRank-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white" />`{=html}
-`</a>`{=html}
-:::
+<img src="https://img.shields.io/badge/SQL-Basic-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white">
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/badge/SQL-Intermediate-2EA44F?style=for-the-badge&logo=hackerrank&logoColor=white">
+
+<br><br>
+
+## 🏅 LeetCode Achievement
+
+<a href="https://leetcode.com/u/Avnishk7/">
+
+<img src="https://img.shields.io/badge/LeetCode-50%20SQL%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+
+</a>
+
+<br><br>
+
+### 📜 Advanced SQL Certificate
+
+<a href="https://www.hackerrank.com/certificates/7a34c255191a">
+
+<img src="https://img.shields.io/badge/🏆%20View%20My%20Advanced%20SQL%20Certificate-HackerRank-2EA44F?style=for-the-badge">
+
+</a>
+
+</div>
+
+---
 
 # 📂 Featured Projects
 
-```{=html}
+<div align="center">
+
 <table>
-```
-```{=html}
 <tr>
-```
-```{=html}
+
 <td width="33%" valign="top">
-```
-### 🛒 Zepto SQL Data Analysis
 
-SQL-based analysis of a Zepto product dataset covering:
+## 🛒 Zepto SQL Data Analysis
 
--   Data exploration
--   Product & category analysis
--   Out-of-stock analysis
--   Duplicate detection
--   Discount analysis
--   Revenue-loss analysis
--   Product ranking
+SQL-based data analysis project using a Zepto product dataset.
 
-**Tech:** `MySQL` `SQL`
+### Key Analysis
 
-`<a href="https://github.com/avnishk7/Zepto-SQL-data-analysis-project">`{=html}View
-Project →`</a>`{=html}
+- Data exploration
+- Product analysis
+- Category analysis
+- Out-of-stock analysis
+- Duplicate detection
+- Discount analysis
+- Revenue loss analysis
+- Product ranking
 
-```{=html}
+**Tech:**  
+`MySQL` `SQL`
+
+<br>
+
+<a href="https://github.com/avnishk7/Zepto-SQL-data-analysis-project">
+
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github">
+
+</a>
+
 </td>
-```
-```{=html}
+
 <td width="33%" valign="top">
-```
-### 🍔 Swiggy SQL Data Warehouse
 
-Designed a **Star Schema Data Warehouse** using:
+## 🍔 Swiggy SQL Project
 
--   Date Dimension
--   Location Dimension
--   Restaurant Dimension
--   Category Dimension
--   Dish Dimension
--   Fact Orders
+Designed a **Star Schema Data Warehouse** for Swiggy restaurant and food data.
 
-**Tech:** `MySQL` `SQL` `Data Warehouse`
+### Includes
 
-`<a href="https://github.com/avnishk7/Swiggy-SQL-Project">`{=html}View
-Project →`</a>`{=html}
+- Date Dimension
+- Location Dimension
+- Restaurant Dimension
+- Category Dimension
+- Dish Dimension
+- Fact Orders
 
-```{=html}
+**Tech:**  
+`MySQL` `SQL` `Data Warehouse`
+
+<br>
+
+<a href="https://github.com/avnishk7/Swiggy-SQL-Project">
+
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github">
+
+</a>
+
 </td>
-```
-```{=html}
+
 <td width="33%" valign="top">
-```
-### 🐍 Python Projects
 
-Collection of Python assignments and practice projects covering:
+## 🐍 Python Projects
 
--   Programming fundamentals
--   Problem solving
--   Data analysis concepts
--   Jupyter Notebook practice
+Collection of Python assignments and practice projects.
 
-**Tech:** `Python` `Jupyter Notebook`
+### Includes
 
-`<a href="https://github.com/avnishk7/python-assignments">`{=html}View
-Projects →`</a>`{=html}
+- Python fundamentals
+- Problem solving
+- Jupyter notebooks
+- Programming practice
+- Data analysis practice
 
-```{=html}
+**Tech:**  
+`Python` `Jupyter Notebook`
+
+<br>
+
+<a href="https://github.com/avnishk7/python-assignments">
+
+<img src="https://img.shields.io/badge/View%20Projects-181717?style=for-the-badge&logo=github">
+
+</a>
+
 </td>
-```
-```{=html}
+
 </tr>
-```
-```{=html}
 </table>
-```
 
-------------------------------------------------------------------------
+</div>
+
+---
 
 # 📚 Currently Learning
 
-::: {align="center"}
-`Advanced SQL`   `Python for Data Analysis`   `Pandas`   `NumPy`\
-`Power BI & DAX`   `Statistics`   `Data Visualization`  
-`Business Intelligence`
-:::
+<div align="center">
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/badge/Advanced%20SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+
+<img src="https://img.shields.io/badge/Python%20for%20Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+
+<img src="https://img.shields.io/badge/DAX-5E35B1?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Statistics-6A1B9A?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Data%20Visualization-00897B?style=for-the-badge">
+
+</div>
+
+---
 
 # 📊 GitHub Stats
 
-::: {align="center"}
-`<img height="180" src="https://github-readme-stats.vercel.app/api?username=avnishk7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />`{=html}
+<div align="center">
 
-`<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avnishk7&layout=compact&theme=tokyonight&hide_border=true" />`{=html}
-:::
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=avnishk7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
 
-------------------------------------------------------------------------
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avnishk7&layout=compact&theme=tokyonight&hide_border=true">
+
+</div>
+
+---
 
 # 🔥 GitHub Streak
 
-::: {align="center"}
-`<img src="https://streak-stats.demolab.com?user=avnishk7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />`{=html}
-:::
+<div align="center">
 
-------------------------------------------------------------------------
+<img src="https://streak-stats.demolab.com?user=avnishk7&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+</div>
+
+---
 
 # 🎯 Career Goal
 
-> **To become a professional Data Analyst who can turn data into
-> actionable business insights and help organizations make data-driven
-> decisions.**
+<div align="center">
 
-I am continuously building projects, solving SQL problems, and improving
-my analytical skills to become industry-ready.
+### 🚀 Becoming a Professional Data Analyst
 
-------------------------------------------------------------------------
+</div>
+
+My goal is to become a professional **Data Analyst** who can transform raw data into actionable business insights and help organizations make data-driven decisions.
+
+I am continuously working on:
+
+📊 Data Analytics Projects  
+🗄️ SQL & Database Skills  
+🐍 Python for Data Analysis  
+📈 Power BI & Visualization  
+🧠 Analytical & Problem-Solving Skills
+
+---
 
 # 🤝 Connect With Me
 
-::: {align="center"}
-`<a href="https://www.linkedin.com/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />`{=html}
-`</a>`{=html}
+<div align="center">
 
-`<a href="https://leetcode.com/u/Avnishk7/">`{=html}
-`<img src="https://img.shields.io/badge/LeetCode-Avnishk7-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />`{=html}
-`</a>`{=html}
+<a href="https://www.linkedin.com/">
 
-`<a href="mailto:YOUR_EMAIL@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />`{=html}
-`</a>`{=html}
-:::
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 
-------------------------------------------------------------------------
+</a>
 
-::: {align="center"}
+<a href="https://leetcode.com/u/Avnishk7/">
+
+<img src="https://img.shields.io/badge/LeetCode-Avnishk7-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+
+</a>
+
+<a href="mailto:avnishmanish1112@gmail.com">
+
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
 ### 💙 Thanks for visiting my profile! ⭐
 
 **Let's connect, collaborate and grow together.**
-:::
+
+</div>
 
