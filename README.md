@@ -189,7 +189,7 @@ Designed a **Star Schema Data Warehouse** for Swiggy restaurant and food data.
 
 ## 🐍 Python Projects
 
-Collection of Python assignments and practice projects.
+Collection of Python assignments and Zepto Analysis project.
 
 ### Includes
 
@@ -204,7 +204,7 @@ Collection of Python assignments and practice projects.
 
 <br>
 
-<a href="https://github.com/avnishk7/python-assignments">
+<a href="https://github.com/avnishk7/Python-Zepto-Project">
 
 <img src="https://img.shields.io/badge/View%20Projects-181717?style=for-the-badge&logo=github">
 
